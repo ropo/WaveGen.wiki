@@ -1,1 +1,6 @@
-Welcome to the WaveGen wiki!
+テスト
+
+画像とか張れるのかな？
+[[http://a1.sphotos.ak.fbcdn.net/hphotos-ak-ash4/215746_202589076440334_100000677299582_587396_6003318_n.jpg]]
+
+ようつべ埋め込みどうするんだろう...
