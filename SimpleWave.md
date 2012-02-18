@@ -1,7 +1,9 @@
-[a39c2f2...](https://github.com/ropo/WaveGen/commit/a39c2f212d8fcb4f891cce0064613bb904a407fb)
+Hash:[a39c2f2...](https://github.com/ropo/WaveGen/commit/a39c2f212d8fcb4f891cce0064613bb904a407fb)
 
 ------
 [EffectGen.cpp](https://github.com/ropo/WaveGen/blob/a39c2f212d8fcb4f891cce0064613bb904a407fb/src/EffectGen.cpp) では次の波形を、指定の周波数で生成する
+
+※ 下記の図は実際の出力をアナログ録音した波長
 
 矩形波  
 ![矩形波](http://arc.ropo.jp/git/wave_sq.jpg)  
