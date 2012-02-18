@@ -4,4 +4,4 @@
 今回のコミットは、SoundOutputWaveFile を使用している。  
 SoundOutputDS への切り替えは現在静的なために、AppMain::Startup にて切り替える。
 
-![overview](http://cloud.github.com/downloads/ropo/WaveGen/hub4over.jpg)
+![概要](http://arc.ropo.jp/git/hub4over.jpg)
