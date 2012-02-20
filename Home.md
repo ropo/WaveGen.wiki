@@ -14,7 +14,7 @@ Windows と VisualC++ で音を作るところから遊ぶ盆栽プロジェク�
 2. [[出力をスピーカー以外に対応|SoundOutputModule]] ... Hash : [6d8577b...](https://github.com/ropo/WaveGen/commit/6d8577bba367eedecd75fdc5c07305b547dd42c0) 2012/2/19
  * 出力先もスイッチングしたい
 3. 再生するプレーヤーを作る
- * [[簡単な埋め込みで発音する|SeqInputConst]] SeqInputConst ... Hash : 
+ * [[簡単な埋め込みで発音する|SeqInputConst]] SeqInputConst ... Hash : [e6cd873...](https://github.com/ropo/WaveGen/commit/e6cd8739a50ad98a8ac31a706fc6a55f3d0ca669) 2012/2/20
  * 演奏データで曲を！
 4. [[同時発音数を増やす|Mixing]]
  * 単音じゃヤダ
