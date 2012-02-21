@@ -7,7 +7,8 @@ Windows と VisualC++ で音を作るところから遊ぶ盆栽プロジェク�
 [WaveGen.exe](https://github.com/ropo/WaveGen/blob/master/Release/WaveGen.exe?raw=true)
 
 --------------------
-盆栽済み＆予定
+盆栽済み＆予定  
+説明後の Hash は、初めて実装したコミット。不具合があって直後に修正されている場合もある。
 
 1. [[単純な波形|SimpleWave]] ... Hash : [a39c2f2...](https://github.com/ropo/WaveGen/commit/a39c2f212d8fcb4f891cce0064613bb904a407fb) 2012/2/17
  * 波を作ろう
@@ -15,11 +16,11 @@ Windows と VisualC++ で音を作るところから遊ぶ盆栽プロジェク�
  * 出力先もスイッチングしたい
 3. 再生するプレーヤーを作る
  * [[簡単な埋め込みで発音する|SeqInputConst]] SeqInputConst ... Hash : [e6cd873...](https://github.com/ropo/WaveGen/commit/e6cd8739a50ad98a8ac31a706fc6a55f3d0ca669) 2012/2/20
- * [[演奏データで曲を！|SeqInputMML]] SeqInputMML ... Hash : [745faf7...](https://github.com/ropo/WaveGen/commit/745faf74f2880f2bdcacc95f33b1d9e15b98dd04)
+ * [[演奏データで曲を！|SeqInputMML]] SeqInputMML ... Hash : [745faf7...](https://github.com/ropo/WaveGen/commit/745faf74f2880f2bdcacc95f33b1d9e15b98dd04) 2012/2/21
 4. [[同時発音数を増やす|Mixing]]
  * 単音じゃヤダ
 5. エフェクターをミキサに入れる
-6. [[ADSRエフェクトを入れる|EffectADSR]]
+6. ADSRエフェクトを入れる ... Hash : [4322fd3...](https://github.com/ropo/WaveGen/commit/4322fd369c2e797dd61d3f31cd4085f3bfd1c5e0) 2012/2/21
  * 音を豊かに
 7. [[エコーエフェクトを入れる|EffectEcho]]
  * よく聞こえる不思議
