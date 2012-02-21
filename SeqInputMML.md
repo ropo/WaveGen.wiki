@@ -26,11 +26,21 @@ MML(MusicMacroLanguage)から音を鳴らす
  * @2 ... のこぎり波
  * @3 ... 正弦波
  * @4 ... ノイズ波
+* ADSR(\<aPower>, \<aTime>, \<dTime>, \<sPower>, \<rTime>)
+ * ADSRのパラメータ指定。以降の発音はこのADSRエフェクトが掛かる。パラメータはすべて少数可能
+ * aPower = アタックの強さ。基本ボリュームの倍率になる
+ * aTime = アタック時間 (秒)
+ * dTime = ディケイ時間 (秒)
+ * sPower = サスティンの強さ。基本ボリュームの倍率になる
+ * rTime = リリース時間
 
-## Sample MML
+## サンプル MML
  t160 o3 l8 q70 @0
  c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< <
  a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< b->b-< b->b-< b->b-< b->b-<  >
  c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< <
  a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< b->b-< b->b-< b->b-< b->b-<  >
-[samnple mp3](http://arc.ropo.jp/git/hub6sample.mp3)
+
+上記の音楽データ [mp3](http://arc.ropo.jp/git/hub6sample.mp3)
+
+上記に ADSR(1.0, 0.01, 0.05, 0.8, 0.3) を加えた [mp3](http://arc.ropo.jp/git/hub8sample.mp3)
