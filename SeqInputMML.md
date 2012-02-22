@@ -57,4 +57,4 @@ MML(MusicMacroLanguage)から音を鳴らす
 
 ## サンプルMML ちるの
 * [MML](https://raw.github.com/ropo/WaveGen/131b2fa6699e482c7a496f26aaafb82df83ed2aa/sample.mml) ... 2ch - [mp3](http://arc.ropo.jp/git/hub9sample.mp3)
-* [MML](https://raw.github.com/ropo/WaveGen/984ae3b49c8fcce685d274da545b80b45ee74e4c/sample.mml) ... 3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
+* [MML](https://github.com/ropo/WaveGen/blob/master/sample.mml) ... 3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
