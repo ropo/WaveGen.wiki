@@ -13,6 +13,8 @@ MML(MusicMacroLanguage)から音を鳴らす
  * l4 なら以後の音長省略時に四分音符長が使われる。付点対応。初期値は l4
 * o\<num> ... オクターブ指定
  * o3 なら以後の音階がオクターブ 3 になる。初期値は o5
+* v\<num>
+ * num = ボリューム。0 は無音 127 が等倍 。それ以上はピークを超える場合があるので注意
 * q\<num> ... ゲート率指定
  * 以後の音階の発音の割合を 0-100 で指定する  
    q75 を指定し四分音符を発音すると、付点８分音符長発音し１６分音符長休符となる。q100c8.r16 と同義
@@ -33,6 +35,8 @@ MML(MusicMacroLanguage)から音を鳴らす
  * dTime = ディケイ時間 (秒)
  * sPower = サスティンの強さ。基本ボリュームの倍率になる
  * rTime = リリース時間
+* TRACK(\<num>)
+ * num = トラック番号 0-15
 
 ## サンプル MML
  t160 o3 l8 q70 @0
@@ -41,6 +45,9 @@ MML(MusicMacroLanguage)から音を鳴らす
  c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< c>c< <
  a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< a->a-< b->b-< b->b-< b->b-< b->b-<  >
 
-上記の音楽データ [mp3](http://arc.ropo.jp/git/hub6sample.mp3)
+* 上記の音楽データ [mp3](http://arc.ropo.jp/git/hub6sample.mp3)
+* 上記に ADSR(1.0, 0.01, 0.05, 0.8, 0.3) を加えた [mp3](http://arc.ropo.jp/git/hub8sample.mp3)
 
-上記に ADSR(1.0, 0.01, 0.05, 0.8, 0.3) を加えた [mp3](http://arc.ropo.jp/git/hub8sample.mp3)
+## サンプルMML ちるの
+* [MML](https://raw.github.com/ropo/WaveGen/131b2fa6699e482c7a496f26aaafb82df83ed2aa/sample.mml) ... 2ch - [mp3](http://arc.ropo.jp/git/hub9sample.mp3)
+* [MML](https://raw.github.com/ropo/WaveGen/984ae3b49c8fcce685d274da545b80b45ee74e4c/sample.mml) ... 3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
