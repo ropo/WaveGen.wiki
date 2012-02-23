@@ -29,6 +29,9 @@ MML(MusicMacroLanguage)から音を鳴らす
  * @2 ... のこぎり波
  * @3 ... 正弦波
  * @4 ... ノイズ波
+* @w\<num> ... デューティー比指定
+ * 音色が矩形波の場合にのみ有効
+ * num = 矩形のデューティー比をパーミルで指定する (1-999)。初期値 500。　250で25%。 125で12.5%となる。
 * [\<num> : ] ... ループ制御
  * 対になった [ ] ブロック間を、省略可能の num 回繰り返す
  * : は省略可能で最後のループ時に、ループを抜ける。 [3 ab : cd ] ef の場合は ab cd ab cd ab ef と演奏される
@@ -60,3 +63,4 @@ MML(MusicMacroLanguage)から音を鳴らす
 * [MML](https://raw.github.com/ropo/WaveGen/131b2fa6699e482c7a496f26aaafb82df83ed2aa/sample.mml) ... ちるの2ch - [mp3](http://arc.ropo.jp/git/hub9sample.mp3)
 * [MML](https://github.com/ropo/WaveGen/blob/e7724b8be809bb0d42493594490f2237ba79fd55/sample.mml) ... ちるの3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
 * [MML](https://github.com/ropo/WaveGen/blob/03c84238acbefa0647c9ab54df86a3e309578bbd/sample.mml) ... らぶそん - [mp3](http://arc.ropo.jp/git/hub12sample.mp3)
+* [MML](https://github.com/ropo/WaveGen/blob/5946d2729a62656ae7da79cd209070e888a4d873/sample.mml) ... らぶそん デューティ比指定 - [mp3](http://arc.ropo.jp/git/hub13sample.mp3)
