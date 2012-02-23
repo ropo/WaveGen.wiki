@@ -55,6 +55,7 @@ MML(MusicMacroLanguage)から音を鳴らす
 * 上記の音楽データ [mp3](http://arc.ropo.jp/git/hub6sample.mp3)
 * 上記に ADSR(1.0, 0.01, 0.05, 0.8, 0.3) を加えた [mp3](http://arc.ropo.jp/git/hub8sample.mp3)
 
-## サンプルMML ちるの
-* [MML](https://raw.github.com/ropo/WaveGen/131b2fa6699e482c7a496f26aaafb82df83ed2aa/sample.mml) ... 2ch - [mp3](http://arc.ropo.jp/git/hub9sample.mp3)
-* [MML](https://github.com/ropo/WaveGen/blob/master/sample.mml) ... 3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
+## サンプル
+* [MML](https://raw.github.com/ropo/WaveGen/131b2fa6699e482c7a496f26aaafb82df83ed2aa/sample.mml) ... ちるの2ch - [mp3](http://arc.ropo.jp/git/hub9sample.mp3)
+* [MML](https://github.com/ropo/WaveGen/blob/e7724b8be809bb0d42493594490f2237ba79fd55/sample.mml) ... ちるの3ch - [mp3](http://arc.ropo.jp/git/hub10sample2.mp3)
+* [MML](https://github.com/ropo/WaveGen/blob/03c84238acbefa0647c9ab54df86a3e309578bbd/sample.mml) ... らぶそん - [mp3](http://arc.ropo.jp/git/hub12sample.mp3)
