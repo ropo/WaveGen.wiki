@@ -15,6 +15,7 @@ aTime = dTime = rTime = 0 の場合は、ADSRエフェクトが無い状態に�
 
 ## サンプルMML
 [↓サンプルMP3](http://arc.ropo.jp/git/hub8adsr.mp3)
+
     r2 l8 q50 v30 @0
     
     ADSR( 0, 0   , 0   , 1  , 0   )  cdefgab`c r2
