@@ -77,3 +77,4 @@ MML(MusicMacroLanguage)から音を鳴らす
 * 上記の音楽データ [mp3](http://arc.ropo.jp/git/hub6sample.mp3)
 * 上記に ADSR(1.0, 0.01, 0.05, 0.8, 0.3) を加えた [mp3](http://arc.ropo.jp/git/hub8sample.mp3)
 
+他 [[サンプルＭＭＬ|SampleMML]]
