@@ -59,7 +59,7 @@ MML(MusicMacroLanguage)から音を鳴らす
  * aTime = アタック時間 (秒)
  * dTime = ディケイ時間 (秒)
  * sPower = サスティンの強さ。基本ボリュームの倍率になる
- * rTime = リリース時間
+ * rTime = リリース時間  
    詳細は [[ADSRエフェクト|ADSR]]ページにて。
 * TRACK(\<num>)
  * num = トラック番号 0-15
