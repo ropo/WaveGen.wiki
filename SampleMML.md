@@ -1,5 +1,7 @@
 ## サンプル
-* [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqZomaBattle.mml) ... どらくえゾーマ - [mp3](http://arc.ropo.jp/git/dqZomaBattle.mp3) 2012/02/26 提供:町人Ａ
+* [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/GR1ST4.mml) ... ぐらＭＳＸ - [mp3](http://arc.ropo.jp/git/GR1ST4.mp3) 2012/03/02 提供:魔物Ｂさん
+* [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/thAlice.mml) ... 東方アリス - [mp3](http://arc.ropo.jp/git/thAlice.mp3) 2012/02/27 提供:町人Ａさん
+* [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqZomaBattle.mml) ... どらくえゾーマ - [mp3](http://arc.ropo.jp/git/dqZomaBattle.mp3) 2012/02/26 提供:町人Ａさん
 * [MML](https://github.com/ropo/WaveGen/raw/master/sampleMML/asakage.mml) ... 朝影 - [mp3](http://arc.ropo.jp/git/asakage.mp3) 2012/02/25
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqBattle.mml) ... どらくえバトル - [mp3](http://arc.ropo.jp/git/dqbt.mp3) 2012/02/25
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/hub13.mml) ... らぶそん デューティ比指定 - [mp3](http://arc.ropo.jp/git/dqLoveSong.mp3)
