@@ -53,14 +53,25 @@ MML(MusicMacroLanguage)から音を鳴らす
    c4&c.&c16 のようにいくらでも接続可能  
    c& [cd] のようにループなどのブロック制御にもつながる。この場合は c&cdcd と解釈される  
    サンプル音は [[スイープ|Sweep]]ページにて。
-* ADSR(\<aPower>, \<aTime>, \<dTime>, \<sPower>, \<rTime>)
+* ADSR( \<aPower>, \<aTime>, \<dTime>, \<sPower>, \<rTime> )
  * ADSRのパラメータ指定。以降の発音はこのADSRエフェクトが掛かる。パラメータはすべて少数可能
  * aPower = アタックの強さ。基本ボリュームの倍率になる
  * aTime = アタック時間 (秒)
  * dTime = ディケイ時間 (秒)
  * sPower = サスティンの強さ。基本ボリュームの倍率になる
- * rTime = リリース時間  
+ * rTime = リリース時間 (秒)  
    詳細は [[ADSRエフェクト|ADSR]]ページにて。
+* VIBRATO( \<delay>, \<hz>, \<aPower>, \<aTime>, \<dTime>, \<sPower>, \<sTime>, \<rTime> )
+ * ビブラートを掛けるパラメータ指定。以降の発音はこのビブラートエフェクトが掛かる。パラメータはすべて少数可能
+ * delay = 発音からビブラートが掛かるまでの時間 (秒)
+ * hz = 揺らす周波数。0 でビブラート解除
+ * aPower = ビブラートが掛かりだしてから、aTime 目の揺れ幅を半音数で指定  
+   ※ 2 を指定すると、基準より上下に半音(1)の幅が揺れるため、基準音程が d とすると、 d- ～ d ～ d+ の幅で揺れる
+ * aTime = 揺れ開始か aPower の揺れになるまでの時間 (秒)
+ * dTime = aTime 経過後、sPower の揺れ幅になるまでの時間 (秒)
+ * sPower = 揺れ幅
+ * sTime = sPower を持続する時間 (秒)
+ * rTime = sTime 経過後、揺れ幅をなくすまでの時間 (秒)
 * TRACK(\<num>)
  * num = トラック番号 0-15
 * // ... ラインコメント
