@@ -70,7 +70,7 @@
  * dTime = aTime 経過後、sPower の揺れ幅になるまでの時間 (秒)
  * sPower = 揺れ幅
  * sTime = sPower を持続する時間 (秒)
- * rTime = sTime 経過後、揺れ幅をなくすまでの時間 (秒)
+ * rTime = sTime 経過後、揺れ幅をなくすまでの時間 (秒)  
    詳細は [[ビブラートエフェクト|Vibrato]]ページにて。
 * TRACK(\<num>)
  * num = トラック番号 0-15
