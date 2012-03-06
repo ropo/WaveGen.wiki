@@ -4,7 +4,7 @@
 * 町人Ａさん
  * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/thAlice.mml) ... 東方アリス - [mp3](http://arc.ropo.jp/git/thAlice.mp3) 2012/02/27
  * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqZomaBattle.mml) ... どらくえゾーマ - [mp3](http://arc.ropo.jp/git/dqZomaBattle.mp3) 2012/02/26
-* 魔物Ｂさん
+* 魔物Ｍさん
  * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/GR1ST4.mml) ... ぐらＭＳＸ風 - [mp3](http://arc.ropo.jp/git/GR1ST4.mp3) 2012/03/02
 
 
