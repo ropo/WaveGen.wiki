@@ -1,4 +1,7 @@
 ## サンプル曲
+* [MML](https://gist.github.com/3014981) ... FF3より悠久の風 - [mp3](http://arc.ropo.jp/git/hbu26yuukyu.mp3) 2012/06/29
+* [MML](https://gist.github.com/2987157) ... ディスクシステムメインテーマ～ディスイクン - [mp3](http://arc.ropo.jp/git/hub26fcd2.mp3) 2012/06/25
+* [MML](https://gist.github.com/2954999) ... マザーよりポリアンナ - [mp3](http://arc.ropo.jp/git/hub26polly.mp3) 2012/06/19
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/GR1ST4.mml) ... ぐらＭＳＸ風 - [mp3](http://arc.ropo.jp/git/GR1ST4.mp3) 2012/03/02 提供：魔物Ｍさん
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/thAlice.mml) ... 東方アリス - [mp3](http://arc.ropo.jp/git/thAlice.mp3) 2012/02/27 提供：町人Ａさん
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqZomaBattle.mml) ... どらくえゾーマ - [mp3](http://arc.ropo.jp/git/dqZomaBattle.mp3) 2012/02/26 提供：町人Ａさん
