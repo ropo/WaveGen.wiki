@@ -13,5 +13,5 @@
 
 ## エフェクトサンプル
 * [MML](https://gist.github.com/1991625) ... ノイズドラムサンプル - [mp3](http://arc.ropo.jp/git/hub21fcdrums.mp3) 2012/03/07
-* [MML](https://github.com/ropo/WaveGen/blob/e22fecaea4b5cadcd8a04a1722e420659ebb50a6/sample.mml) ... 朝影ビブラートコマンドサンプル - [mp3](http://arc.ropo.jp/git/hub20vibrato.mp3) 2012/03/03
+* MML ... 朝影ビブラートコマンドサンプル - [mp3](http://arc.ropo.jp/git/hub20vibrato.mp3) 2012/03/03
 * [MML](https://github.com/ropo/WaveGen/blob/03c84238acbefa0647c9ab54df86a3e309578bbd/sample.mml) ... らぶそんデューティ比未指定 - [mp3](http://arc.ropo.jp/git/hub12sample.mp3) 2012/02/23
