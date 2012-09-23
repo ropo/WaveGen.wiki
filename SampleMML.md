@@ -1,4 +1,7 @@
 ## サンプル曲
+* [MML](https://gist.github.com/3768319) ... スぺランカーよりタイトル - [mp3](http://arc.ropo.jp/git/hub29sensei.mp3) 2012/09/23
+* [MML](https://gist.github.com/3766243) ... 忍者ハットリくんよりメインテーマ - [mp3](http://arc.ropo.jp/git/hub29nin.mp3) 2012/09/22
+* [MML](https://gist.github.com/3764621) ... ボンバーマンよりタイトル - [mp3](http://arc.ropo.jp/git/hub29BomT.mp3) 2012/09/22
 * [MML](https://gist.github.com/3014981) ... FF3より悠久の風 - [mp3](http://arc.ropo.jp/git/hbu26yuukyu.mp3) 2012/06/29
 * [MML](https://gist.github.com/2987157) ... ディスクシステムメインテーマ～ディスイクン - [mp3](http://arc.ropo.jp/git/hub26fcd2.mp3) 2012/06/25
 * [MML](https://gist.github.com/2954999) ... マザーよりポリアンナ - [mp3](http://arc.ropo.jp/git/hub26polly.mp3) 2012/06/19
