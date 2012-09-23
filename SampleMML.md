@@ -1,3 +1,5 @@
+※視聴注意：mp3. 2012年2月分のはボリュームが大き目です
+
 ## サンプル曲
 * [MML](https://gist.github.com/3768319) ... スぺランカーよりタイトル - [mp3](http://arc.ropo.jp/git/hub29sensei.mp3) 2012/09/23
 * [MML](https://gist.github.com/3766243) ... 忍者ハットリくんよりメインテーマ - [mp3](http://arc.ropo.jp/git/hub29nin.mp3) 2012/09/22
