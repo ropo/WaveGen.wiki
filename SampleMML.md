@@ -7,6 +7,7 @@
 * [MML](https://gist.github.com/4554401) ...  FF2 バトル1 - [mp3](http://arc.ropo.jp/git/hub29ff2bt1.mp3) 2013/01/17
 * [MML](https://gist.github.com/4536644) ...  ポケモンセンター(赤緑青黄) - [mp3](http://arc.ropo.jp/git/hub29pokecen.mp3) 2013/01/15
 * [MML](https://gist.github.com/4194564) ... 夢工場ドキドキパニック 地上ＢＧＭ - [mp3](http://arc.ropo.jp/git/hub29Yume.mp3) 2012/12/03
+* [MML](https://gist.github.com/4748255) ... ピタゴラスイッチ - [mp3](http://arc.ropo.jp/git/hub29pitagora.mp3) 2012/11/26
 * [MML](https://gist.github.com/3768319) ... スぺランカーよりタイトル - [mp3](http://arc.ropo.jp/git/hub29sensei.mp3) 2012/09/23
 * [MML](https://gist.github.com/3766243) ... 忍者ハットリくんよりメインテーマ - [mp3](http://arc.ropo.jp/git/hub29nin.mp3) 2012/09/22
 * [MML](https://gist.github.com/3764621) ... ボンバーマンよりタイトル - [mp3](http://arc.ropo.jp/git/hub29BomT.mp3) 2012/09/22
