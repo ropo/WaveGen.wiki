@@ -1,9 +1,9 @@
 ※視聴注意：mp3. 2012年2月分のはボリュームが大き目です
 
 ## サンプル曲
-* [MML](https://gist.github.com/4571111) ...  FF2 フィナーレ - [mp3](http://arc.ropo.jp/git/hub29ff2finale.mp3) 2013/01/190
+* [MML](https://gist.github.com/4571111) ...  FF2 フィナーレ - [mp3](http://arc.ropo.jp/git/hub29ff2finale.mp3) 2013/01/19
 * [MML](https://gist.github.com/4563589) ...  シティコネクション メイン - [mp3](http://arc.ropo.jp/git/hub29ccmain.mp3) 2013/01/18
-* [MML](https://gist.github.com/4563196) ...  FF2 フィールド - [mp3](http://arc.ropo.jp/git/hub29ff2field.mp3) 2013/01/17
+* [MML](https://gist.github.com/4563196) ...  FF2 フィールド - [mp3](http://arc.ropo.jp/git/hub29ff2field.mp3) 2013/01/18
 * [MML](https://gist.github.com/4562964) ...  FF2 街 - [mp3](http://arc.ropo.jp/git/hub29ff2town.mp3) 2013/01/18
 * [MML](https://gist.github.com/4562710) ...  FF2 バトル2 - [mp3](http://arc.ropo.jp/git/hub29ff2bt2.mp3) 2013/01/18
 * [MML](https://gist.github.com/4554401) ...  FF2 バトル1 - [mp3](http://arc.ropo.jp/git/hub29ff2bt1.mp3) 2013/01/17
