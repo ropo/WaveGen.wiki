@@ -1,5 +1,3 @@
-※視聴注意：mp3. 2012年2月分のはボリュームが大き目です
-
 ## サンプル曲
 * [MML](https://gist.github.com/4571111) ...  FF2 フィナーレ - [mp3](http://arc.ropo.jp/git/hub29ff2finale.mp3) 2013/01/19
 * [MML](https://gist.github.com/4563589) ...  シティコネクション メイン - [mp3](http://arc.ropo.jp/git/hub29ccmain.mp3) 2013/01/18
@@ -19,6 +17,8 @@
 * [MML](https://gist.github.com/2987157) ... ディスクシステムメインテーマ～ディスイクン - [mp3](http://arc.ropo.jp/git/hub26fcd2.mp3) 2012/06/25
 * [MML](https://gist.github.com/2954999) ... マザーよりポリアンナ - [mp3](http://arc.ropo.jp/git/hub26polly.mp3) 2012/06/19
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/GR1ST4.mml) ... ぐらＭＳＸ風 - [mp3](http://arc.ropo.jp/git/GR1ST4.mp3) 2012/03/02 提供：魔物Ｍさん
+
+※視聴注意：以下の mp3 はボリュームが大き目です
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/thAlice.mml) ... 東方アリス - [mp3](http://arc.ropo.jp/git/thAlice.mp3) 2012/02/27 提供：町人Ａさん
 * [MML](https://raw.github.com/ropo/WaveGen/master/sampleMML/dqZomaBattle.mml) ... どらくえゾーマ - [mp3](http://arc.ropo.jp/git/dqZomaBattle.mp3) 2012/02/26 提供：町人Ａさん
 * [MML](https://github.com/ropo/WaveGen/raw/master/sampleMML/asakage.mml) ... 朝影 - [mp3](http://arc.ropo.jp/git/asakage.mp3) 2012/02/25
