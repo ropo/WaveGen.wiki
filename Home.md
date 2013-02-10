@@ -1,12 +1,6 @@
 ## はじめに
 Windows と VisualC++ で音を作るところから遊ぶ盆栽プロジェクト
 
-コンパイル済み実行ファイルはコミットに含まれています。  
-どうやら GitHub ブラウザ上では過去バイナリは取れないぽいので最新版へのリンクのみ。  
-古いのはgitで取得してください
-
-[WaveGen.exe](https://github.com/ropo/WaveGen/blob/master/WaveGen.exe?raw=true)
-
 ## まとめ資料系
 アプリを使うに当たってのマニュアルなど
 
