@@ -1,5 +1,6 @@
 ## サンプル曲
 * [MML](https://gist.github.com/ropo/7132743) ... メトロイド ブリンスタ - [mp3](http://arc.ropo.jp/git/hub29metBrinstar.mp3) 2013/10/24 提供：魔物Ｍさん
+* [MML](https://gist.github.com/ropo/5244383) ... ロードランナー - [mp3](http://arc.ropo.jp/git/hub30lrclear.mp3) 2013/03/26 提供：魔物Ｍさん
 * [MML](https://gist.github.com/ropo/5149270) ... チャレンジャーScene1 - [mp3](http://arc.ropo.jp/git/hub29challengerscene1.mp3) 2013/03/13 提供：魔物Ｍさん
 * [MML](https://gist.github.com/5148740) ... Ys2 ノルティアの氷壁 - [mp3](http://arc.ropo.jp/git/hub29ys2noltia.mp3) 2013/03/13 提供：魔物Ｍさん
 * [MML](https://gist.github.com/ropo/5088719) ... FF3 OP - [mp3](http://arc.ropo.jp/git/hub29ff3op.mp3) 2013/03/13 提供：魔物Ｍさん
