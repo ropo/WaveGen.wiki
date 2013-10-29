@@ -1,4 +1,6 @@
 ## サンプル曲
+* [MML](https://gist.github.com/ropo/7212033) ... ドラクエ３ おおぞらをとぶ - [mp3](http://arc.ropo.jp/git/hub29dq3fits.mp3) 2013/10/29
+* [MML](https://gist.github.com/ropo/7207637) ... ドラクエ３　広野を行く - [mp3](http://arc.ropo.jp/git/hub29dq3alf.mp3) 2013/10/28
 * [MML](https://gist.github.com/ropo/7183468) ... ドラクエ２ フィールド２ - [mp3](http://arc.ropo.jp/git/hub29dq2field2.mp3) 2013/10/28
 * [MML](https://gist.github.com/ropo/7177803) ... ドラクエ２ フィールド１ - [mp3](http://arc.ropo.jp/git/hub29dq2field1.mp3) 2013/10/27
 * [MML](https://gist.github.com/ropo/7148092) ... バイナリィランド メイン - [mp3](http://arc.ropo.jp/git/hub29blmain.mp3) 2013/10/25 提供：魔物Ｍさん
