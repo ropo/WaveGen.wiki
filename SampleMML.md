@@ -1,4 +1,5 @@
 ## サンプル曲
+* [MML](https://gist.github.com/ropo/7228442) ... ドラクエ２ バトルテーマ - [mp3](http://arc.ropo.jp/git/hub29dq2battle1.mp3) 2013/10/30
 * [MML](https://gist.github.com/ropo/7227466) ... ドラクエ２ エンディング～この道わが旅～ - [mp3](http://arc.ropo.jp/git/hub29dq2ed.mp3) 2013/10/30 提供：魔物Ｍさん
 * [MML](https://gist.github.com/ropo/7213374) ... ドラクエ３ 冒険の旅 - [mp3](http://arc.ropo.jp/git/hub29dq3field.mp3) 2013/10/29
 * [MML](https://gist.github.com/ropo/7212033) ... ドラクエ３ おおぞらをとぶ - [mp3](http://arc.ropo.jp/git/hub29dq3fits.mp3) 2013/10/29
