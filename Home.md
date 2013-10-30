@@ -1,7 +1,7 @@
 ## はじめに
 Windows と VisualC++ で音を作るところから遊ぶ盆栽プロジェクト
 
-最新版 - http://arc.ropo.jp/git/WaveGenEditor28.zip (2012/7/18)
+最新版バイナリ(Windows) - http://arc.ropo.jp/git/WaveGenEditor28.zip (2012/7/18)
 
 ## まとめ資料系
 アプリを使うに当たってのマニュアルなど
