@@ -1,4 +1,5 @@
 ## サンプル曲
+* [MML](https://gist.github.com/ropo/e27dc97253100659daac) ... メトロイド タイトル - [mp3](http://arc.ropo.jp/git/hub29metTitle.mp3) 2014/10/26 提供：魔物Ｍさん
 * [MML](https://gist.github.com/ropo/7655556) ... お風呂が湧いた時の曲 - [mp3](http://arc.ropo.jp/git/hub29ofuro.mp3) 2013/11/26 提供：魔物Ｍさん
 * [MML](https://gist.github.com/ropo/7228442) ... ドラクエ２ バトルテーマ - [mp3](http://arc.ropo.jp/git/hub29dq2battle1.mp3) 2013/10/30
 * [MML](https://gist.github.com/ropo/7227466) ... ドラクエ２ エンディング～この道わが旅～ - [mp3](http://arc.ropo.jp/git/hub29dq2ed.mp3) 2013/10/30 提供：魔物Ｍさん
